@@ -1,0 +1,6 @@
+/* Reutiliza card-form y data-table de herramientas.css */
+@import './herramientas.css';
+
+.row-devuelto td {
+  color: #999;
+}
